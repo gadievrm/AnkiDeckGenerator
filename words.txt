@@ -1,0 +1,791 @@
+مُعَلِّمَتَك
+your teacher
+
+إِبْراهيم
+Ibrahim
+
+جارة
+neighbor, neighbor's
+
+مَدينَتِك
+your city
+
+مَدينَتَك
+your city
+
+جارَتي
+my neighbor
+
+مُعَلِّمَتِك
+your teacher
+
+قِطَّتَك
+your cat
+
+جَدَّتَك
+your grandmother
+
+زَوْجَتِك
+your wife
+
+زَوْجَتَك
+your wife, your wife's
+
+لُبْنانِيّة
+Lebanese
+
+قِطّة
+cat
+
+لَطيفة
+kind, sweet, nice
+
+زَوْجة
+wife
+
+زَوْجَتي
+my wife
+
+جَدَّتي
+my grandmother
+
+جَدّ
+grandfather's, grandfather, a grandfather
+
+جَدّي
+my grandfather, grandpa's
+
+مَحْمود
+Mahmoud
+
+جَدّة
+grandmother
+
+ما
+haven't, ma, hasn't
+
+اِسْم
+name
+
+اِسْمي
+my name
+
+اِسْمِك
+your name
+
+اِسْمَك
+your name
+
+جارِك
+your neighbor
+
+كَراجِك
+your garage
+
+بَيْتِك
+your house
+
+جاكيتَك
+your jacket
+
+جارَك
+your neighbor
+
+كَراجَك
+your garage
+
+بَيْتَك
+your house
+
+بِنْتَك
+your daughter
+
+زَوْجِك
+your husband
+
+بِنْتِك
+your daughter
+
+كَلْبِك
+your dog
+
+كَلْبَك
+your dog
+
+اِبْنِك
+your son
+
+اِبْنَك
+your son
+
+مُعَلِّمي
+my teacher
+
+جاري
+my neighbor, neighbor's
+
+زَوْجي
+my husband
+
+بَيْتي
+my house, my home
+
+أُسْتاذي
+my professor
+
+مُحاسِب
+accountant
+
+تَعْبان
+tired
+
+توب
+laptop
+
+طوب
+brick
+
+طيب
+kind
+
+بِنْتي
+my daughter
+
+أَبي
+my father, my dad
+
+أُخْتي
+my sister
+
+أُمّي
+my mother
+
+أَخي
+my brother
+
+كَلْبي
+my dog
+
+اِبْني
+my son
+
+أَخ
+brother
+
+أُمّ
+mother
+
+كَلْب
+dog
+
+أُخْت
+sister
+
+اِبْن
+son
+
+اَلْجار
+the neighbor
+
+اَلْمُحامي
+the lawyer, attorney
+
+اَلْأُسْتاذ
+the professor, professor, the gentleman
+
+اَلْمَدينة
+the city
+
+اَلْجامِعة
+the university, university
+
+مُحامي
+lawyer, a lawyer
+
+طَويل
+long, tall
+
+اَلْمُعَلِّمة
+the teacher
+
+اَلْباب
+the door
+
+اَلْمُعَلِّم
+the teacher
+
+اَلْبَيْت
+the home, the house, house
+
+اَلْمُتَرْجِم
+the translator
+
+اَلْكَراج
+the garage
+
+اَلْمُهَنْدِسة
+the engineer
+
+تَحْت
+under
+
+ريم
+Reem
+
+أُرْدُنِيّة
+Jordanian
+
+في
+with, fi, into
+
+مَغْرِبِيّة
+Moroccan
+
+أُرْدُنِيّ
+Jordanian
+
+مَغْرِبِيّ
+Moroccan
+
+بَيْروت
+Beirut
+
+هارْفارْد
+Harvard
+
+بَرْلين
+Berlin
+
+مَشْهورة
+famous, known
+
+إِسْلامِيّة
+Islamic
+
+مُزْدَحِمة
+crowded
+
+نْيويورْك
+New York
+
+اَلْأَزْهَر
+Al-Azhar
+
+بَحْر
+sea
+
+مُهِمّ
+important
+
+سَهْلة
+easy, simple
+
+سَهْل
+easy
+
+بِناية
+building, a building
+
+مُهِمّة
+important
+
+لُغة
+language, a language
+
+سَيّارة
+car
+
+غُرْفة
+room
+
+جامِعة
+university
+
+كَبيرة
+older, big, old
+
+واسِعة
+roomy, spacious, loose
+
+مَدينة
+city
+
+مَلِكة
+queen
+
+جَديدة
+new
+
+أَرْوى
+Arwa, Arwa is
+
+مُهَنْدِسة
+engineer, an engineer, as an engineer
+
+غَسّان
+Ghassan, Ghassan is
+
+مُهَنْدِس
+engineer
+
+هَل
+is, do, does
+
+لَمى
+Lama, Lama is
+
+فَرَنْسِيّة
+French
+
+هُوَّ
+he
+
+هِيَّ
+she
+
+فَرَنْسِيّ
+French
+
+باريس
+Paris
+
+أَمْسْتِرْدام
+Amsterdam
+
+هولَنْدِيّ
+Dutch
+
+جَوْعانة
+hungry
+
+غَريب
+weird
+
+جَوْعان
+hungry
+
+مُعَلِّم
+teacher, professor, a teacher
+
+جِدّاً
+very
+
+غَريبة
+weird
+
+مُعَلِّمة
+teacher, a teacher, as a teacher
+
+سَريعة
+fast
+
+مُتَرْجِمة
+a translator, translator, as a translator
+
+سورِيّة
+Syrian
+
+تونِسِيّة
+Tunisian
+
+بَشير
+Bashir, Bashir is
+
+عَلي
+Ali, Ali is
+
+جَيِّدة
+good
+
+أُسْتاذة
+a professor, professor, as a professor
+
+مايْك
+Mike, Mike is
+
+دُكْتورة
+doctor, a doctor
+
+سامْية
+Samia, Samia is
+
+رانْيا
+Rania, Rania is
+
+أُسْتاذ
+professor, teacher, a professor
+
+مُمْتازة
+amazing
+
+أَمْريكِيّة
+American
+
+ذَكِيّة
+smart, clever
+
+وَلَد
+boy, a boy, child
+
+عَرَبِيّة
+Arab, Arabic
+
+بِنْت
+daughter, a girl
+
+رَجُل
+man, a man
+
+اِمْرَأة
+a woman, woman
+
+سيرة
+biography
+
+شاشة
+screen, display
+
+سادة
+gentlemen
+
+أَنْتِ
+you, you are
+
+أَلْمانْيا
+Germany
+
+أَنْتَ
+you, you are
+
+فَرَنْسا
+France
+
+أُسْتُرالْيا
+Australia
+
+مِن أَيْن
+from where, where from, whence
+
+أَيْن
+where
+
+شُكْراً
+thank you
+
+أَهْلاً
+hello
+
+مَها
+Maha
+
+تَماماً
+absolutely, totally
+
+عَفْواً
+excuse me, you're welcome
+
+يا
+hey, oh, yay
+
+فَريد
+Farid
+
+اً
+an, a, one
+
+باع
+sold
+
+كَنَدِيّ
+Canadian
+
+كَنَدا
+Canada
+
+إِسْكُتْلَنْدا
+Scotland
+
+هولَنْدا
+Holland
+
+إِنْجِلْتِرا
+England
+
+إِسْكُتْلَنْدِيّ
+Scottish
+
+إِنْجِليزِيّ
+English
+
+مَساء
+evening
+
+شَيْء
+a thing, thing, anything
+
+سوء
+bad
+
+عِنْد روزا
+Rosa has
+
+عِنْد جورْج
+George has
+
+عِنْد شادي
+Shadi has
+
+عِنْد جودي
+Judy has
+
+جَميل
+beautiful, pretty, nice
+
+عِنْد
+have, has, at
+
+عِنْد عُمَر
+Omar has, at Omar's house
+
+سيث
+Seth, Seth is
+
+تونِسِيّ
+Tunisian
+
+عُمانِيّ
+Omani
+
+سورِيّ
+Syrian
+
+شادي
+Shadi, Shadi is
+
+لُبنانِيّ
+Lebanese
+
+أَمريكِيّ
+American
+
+عُمان
+Oman
+
+أَنا
+I
+
+مِن
+than, of, from
+
+تونِس
+Tunisia
+
+لُبنان
+Lebanon
+
+سوريا
+Syria
+
+أَمريكا
+America
+
+سي
+c, c., cd
+
+أول
+the first, first
+
+أو
+or
+
+أَب
+father
+
+تامِر
+Tamer, Tamer is
+
+عَرَبِيّ
+Arab
+
+ذَكِيّ
+smart
+
+عُمَر
+Omar, Omar is
+
+دَوود
+David is, David, Dawood is
+
+سَريع
+fast
+
+جُبن
+cheese
+
+بِلا
+no, without
+
+لا
+neither, do not, n't
+
+بَلَد
+country, a country
+
+دُوو
+Duo, Duo is
+
+سام
+Sam, toxic, Sam is
+
+سَعيد
+happy, delighted, nice
+
+مُتَرجِم
+translator, interpreter, a translator
+
+زَيد
+Zayd, Zayd is
+
+دُكتور
+doctor, physician, a doctor
+
+مُمتِع
+entertaining, fun, interesting
+
+جَيِّد
+good
+
+سَمَك
+fish
+
+عادي
+normal, casual, ordinary
+
+دَجاج
+chicken
+
+كَريم
+generous
+
+بارِد
+cold
+
+بيع
+selling
+
+سَ
+will, shall, is going to
+
+باب
+door
+
+كَبير
+big
+
+جاكيت
+jacket
+
+جَديد
+new
+
+كَراج
+garage
+
+بَيت
+house, home, a house
+
+تاج
+crown
+
+مُمتاز
+amazing, excellent, perfect
+
+زَوج
+husband, a husband
+
+جار
+a neighbor, neighbor, neighbor's
+
+كيك
+cakes
+
+ريجا
+Riga
+
+باكو
+Baku
+
+داكار
+Dakar
+
+جوبا
+Juba
+
+كوبا
+Cuba
+
+بيرو
+Peru
+
+كوريا
+Korea
+
+واي
+wi
+
+كوب
+cup, mug
+
+كَري
+Carrie, Carrie is
+
+روزا
+Rosa, Rosa is
+
+جودي
+Judy, Judy is, judy's
+
+بوب
+Bob, Bob is, pop
+
+رَواد
+Rawad, Rawad is
+
+جورج
+George, George is
+
+جاك
+jack
+
+ذو
+with, Of
+
+وَ
+and
+
+رَ
+See
+
+دور
+role, floor, floor's
+
+رود
+rhode
+
+ري
+watering
+
+زار
+visited
+
+ي
+my, I, me
+
+زي
+costume, uniform, costume's
+
+دي
+this, these, those
+
+و
+and
